@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1200" height="430" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1200 430" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>basicTwoEndSystem topology</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1200" height="430"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-430)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="408.4423828125" y="400" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 20px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,800) scale(1,-1)">Dual-redundant physical topology</text>
+			<path d="M 215,215 L 539,310 Z" style="stroke: rgb(21%,36%,65%); stroke-linecap: butt; stroke-width: 2;"/>
+			<path d="M 661,310 L 985,215 Z" style="stroke: rgb(21%,36%,65%); stroke-linecap: butt; stroke-width: 2;"/>
+			<rect x="505.009521484375" y="301" width="23.98095703125" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="510.009521484375" y="305" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(21%,36%,65%); stroke:none;" transform="translate(0,610) scale(1,-1)">p0</text>
+			<rect x="671.009521484375" y="301" width="23.98095703125" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="676.009521484375" y="305" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(21%,36%,65%); stroke:none;" transform="translate(0,610) scale(1,-1)">p1</text>
+			<rect x="540.0" y="281.0" width="120.0" height="58.0" rx="9" ry="9" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="576.55517578125" y="314" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,628) scale(1,-1)">S1-A</text>
+			<text x="570.262939453125" y="296" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(84%,94%,94%); stroke:none;" transform="translate(0,592) scale(1,-1)">SwitchA[0]</text>
+			<text x="358.0078125" y="337" style="font-family: 'DejaVu Sans', sans-serif; font-size: 12px;fill: rgb(21%,36%,65%); stroke:none;" transform="translate(0,674) scale(1,-1)">VL 0x1000</text>
+			<polygon points="839.2 257.75, 830.0512 265.643, 827.2376 256.047" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(21%,36%,65%); fill-rule: evenodd;"/>
+			<path d="M 215,215 L 539,120 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 2; stroke-dasharray: 7, 4;"/>
+			<path d="M 661,120 L 985,215 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 2; stroke-dasharray: 7, 4;"/>
+			<rect x="505.009521484375" y="111" width="23.98095703125" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="510.009521484375" y="115" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(3%,49%,54%); stroke:none;" transform="translate(0,230) scale(1,-1)">p0</text>
+			<rect x="671.009521484375" y="111" width="23.98095703125" height="15" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="676.009521484375" y="115" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(3%,49%,54%); stroke:none;" transform="translate(0,230) scale(1,-1)">p1</text>
+			<rect x="540.0" y="91.0" width="120.0" height="58.0" rx="9" ry="9" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="576.66064453125" y="124" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,248) scale(1,-1)">S1-B</text>
+			<text x="570.252197265625" y="106" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(84%,94%,94%); stroke:none;" transform="translate(0,212) scale(1,-1)">SwitchB[0]</text>
+			<text x="358.0078125" y="147" style="font-family: 'DejaVu Sans', sans-serif; font-size: 12px;fill: rgb(3%,49%,54%); stroke:none;" transform="translate(0,294) scale(1,-1)">VL 0x1000</text>
+			<polygon points="839.2 172.25, 827.2376 173.953, 830.0512 164.357" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<rect x="128.0" y="190.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="157.58984375" y="219" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,438) scale(1,-1)">E0</text>
+			<text x="131.37646484375" y="201" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,402) scale(1,-1)">ES[0] - source</text>
+			<rect x="988.0" y="190.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="1017.58984375" y="219" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,438) scale(1,-1)">E1</text>
+			<text x="987.281005859375" y="201" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,402) scale(1,-1)">ES[1] - receiver</text>
+			<text x="371.16064453125" y="35" style="font-family: 'DejaVu Sans', sans-serif; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,70) scale(1,-1)">A and B carry copies of the same VL; the receiver checks redundancy.</text>
+		</g>
+	</g>
+</svg>

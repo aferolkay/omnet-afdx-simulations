@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="1200" height="710" preserveAspectRatio="xMinYMin meet" viewBox="0 0 1200 710" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>realisticNetwork topology</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="1200" height="710"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-710)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="413.583984375" y="685" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 20px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,1370) scale(1,-1)">Logical topology - plane A shown</text>
+			<text x="342.262939453125" y="662" style="font-family: 'DejaVu Sans', sans-serif; font-size: 13px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1324) scale(1,-1)">Plane B mirrors every switch, port and link. End systems attach to both planes.</text>
+			<path d="M 350,585 L 600,365 Z" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="418.009521484375" y="517.6" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="423.009521484375" y="521.6" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1043) scale(1,-1)">p0</text>
+			<path d="M 850,585 L 600,365 Z" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="758.009521484375" y="517.6" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="763.009521484375" y="521.6" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1043) scale(1,-1)">p5</text>
+			<path d="M 1100,465 L 930,365 Z" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="1033.609521484375" y="436.0" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="1038.609521484375" y="440.0" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,880) scale(1,-1)">p0</text>
+			<path d="M 1100,285 L 930,365 Z" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="1033.609521484375" y="313.6" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="1038.609521484375" y="317.6" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,635) scale(1,-1)">p1</text>
+			<path d="M 1070,165 L 850,165 Z" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="987.609521484375" y="168.0" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="992.609521484375" y="172.0" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,344) scale(1,-1)">p0</text>
+			<path d="M 850,65 L 850,165 Z" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="838.009521484375" y="100.0" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="843.009521484375" y="104.0" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,208) scale(1,-1)">p1</text>
+			<path d="M 850,165 L 600,365 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 2.7;"/>
+			<rect x="780.509521484375" y="215.0" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="785.509521484375" y="219.0" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(3%,49%,54%); stroke:none;" transform="translate(0,438) scale(1,-1)">p2</text>
+			<rect x="645.509521484375" y="323.0" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="650.509521484375" y="327.0" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(3%,49%,54%); stroke:none;" transform="translate(0,654) scale(1,-1)">p6</text>
+			<path d="M 930,365 L 600,365 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 2.7;"/>
+			<rect x="842.109521484375" y="369.0" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="847.109521484375" y="373.0" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(3%,49%,54%); stroke:none;" transform="translate(0,746) scale(1,-1)">p2</text>
+			<rect x="663.909521484375" y="369.0" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="668.909521484375" y="373.0" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(3%,49%,54%); stroke:none;" transform="translate(0,746) scale(1,-1)">p7</text>
+			<path d="M 270,365 L 600,365 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 2.7;"/>
+			<rect x="333.909521484375" y="369.0" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="338.909521484375" y="373.0" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(3%,49%,54%); stroke:none;" transform="translate(0,746) scale(1,-1)">p2</text>
+			<rect x="512.109521484375" y="369.0" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="517.109521484375" y="373.0" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(3%,49%,54%); stroke:none;" transform="translate(0,746) scale(1,-1)">p8</text>
+			<path d="M 350,165 L 600,365 Z" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 2.7;"/>
+			<rect x="395.509521484375" y="215.0" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="400.509521484375" y="219.0" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(3%,49%,54%); stroke:none;" transform="translate(0,438) scale(1,-1)">p2</text>
+			<rect x="530.509521484375" y="323.0" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="535.509521484375" y="327.0" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(3%,49%,54%); stroke:none;" transform="translate(0,654) scale(1,-1)">p9</text>
+			<path d="M 450,585 L 600,365 Z" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="486.009521484375" y="517.6" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="491.009521484375" y="521.6" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1043) scale(1,-1)">p1</text>
+			<path d="M 550,585 L 600,365 Z" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="554.009521484375" y="517.6" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="559.009521484375" y="521.6" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1043) scale(1,-1)">p2</text>
+			<path d="M 130,165 L 350,165 Z" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="188.409521484375" y="168.0" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="193.409521484375" y="172.0" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,344) scale(1,-1)">p0</text>
+			<path d="M 350,65 L 350,165 Z" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="338.009521484375" y="100.0" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="343.009521484375" y="104.0" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,208) scale(1,-1)">p1</text>
+			<path d="M 100,465 L 270,365 Z" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="142.409521484375" y="436.0" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="147.409521484375" y="440.0" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,880) scale(1,-1)">p0</text>
+			<path d="M 100,285 L 270,365 Z" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="142.409521484375" y="313.6" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="147.409521484375" y="317.6" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,635) scale(1,-1)">p1</text>
+			<path d="M 650,585 L 600,365 Z" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="622.009521484375" y="517.6" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="627.009521484375" y="521.6" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1043) scale(1,-1)">p3</text>
+			<path d="M 750,585 L 600,365 Z" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.8;"/>
+			<rect x="690.009521484375" y="517.6" width="23.98095703125" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="695.009521484375" y="521.6" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1043) scale(1,-1)">p4</text>
+			<rect x="540.0" y="336.0" width="120.0" height="58.0" rx="9" ry="9" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="587.255859375" y="369" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,738) scale(1,-1)">S1</text>
+			<text x="570.262939453125" y="351" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(84%,94%,94%); stroke:none;" transform="translate(0,702) scale(1,-1)">SwitchA[0]</text>
+			<rect x="210.0" y="336.0" width="120.0" height="58.0" rx="9" ry="9" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="257.255859375" y="369" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,738) scale(1,-1)">S2</text>
+			<text x="240.262939453125" y="351" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(84%,94%,94%); stroke:none;" transform="translate(0,702) scale(1,-1)">SwitchA[1]</text>
+			<rect x="870.0" y="336.0" width="120.0" height="58.0" rx="9" ry="9" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="917.255859375" y="369" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,738) scale(1,-1)">S3</text>
+			<text x="900.262939453125" y="351" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(84%,94%,94%); stroke:none;" transform="translate(0,702) scale(1,-1)">SwitchA[2]</text>
+			<rect x="290.0" y="136.0" width="120.0" height="58.0" rx="9" ry="9" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="337.255859375" y="169" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,338) scale(1,-1)">S4</text>
+			<text x="320.262939453125" y="151" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(84%,94%,94%); stroke:none;" transform="translate(0,302) scale(1,-1)">SwitchA[3]</text>
+			<rect x="790.0" y="136.0" width="120.0" height="58.0" rx="9" ry="9" style="stroke: rgb(3%,49%,54%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(3%,49%,54%); fill-rule: evenodd;"/>
+			<text x="837.255859375" y="169" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(100%,100%,100%); stroke:none;" transform="translate(0,338) scale(1,-1)">S5</text>
+			<text x="820.262939453125" y="151" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(84%,94%,94%); stroke:none;" transform="translate(0,302) scale(1,-1)">SwitchA[4]</text>
+			<rect x="608.0" y="560.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="637.58984375" y="589" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,1178) scale(1,-1)">E0</text>
+			<text x="635.242919921875" y="571" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1142) scale(1,-1)">ES[0]</text>
+			<rect x="708.0" y="560.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="737.58984375" y="589" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,1178) scale(1,-1)">E9</text>
+			<text x="735.242919921875" y="571" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1142) scale(1,-1)">ES[1]</text>
+			<rect x="308.0" y="560.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="331.32763671875" y="589" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,1178) scale(1,-1)">E10</text>
+			<text x="335.242919921875" y="571" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1142) scale(1,-1)">ES[2]</text>
+			<rect x="508.0" y="560.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="531.32763671875" y="589" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,1178) scale(1,-1)">E11</text>
+			<text x="535.242919921875" y="571" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1142) scale(1,-1)">ES[3]</text>
+			<rect x="58.0" y="260.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="81.32763671875" y="289" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,578) scale(1,-1)">E12</text>
+			<text x="85.242919921875" y="271" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,542) scale(1,-1)">ES[4]</text>
+			<rect x="1058.0" y="260.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="1081.32763671875" y="289" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,578) scale(1,-1)">E13</text>
+			<text x="1085.242919921875" y="271" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,542) scale(1,-1)">ES[5]</text>
+			<rect x="808.0" y="560.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="837.58984375" y="589" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,1178) scale(1,-1)">E1</text>
+			<text x="835.242919921875" y="571" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1142) scale(1,-1)">ES[6]</text>
+			<rect x="58.0" y="440.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="87.58984375" y="469" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,938) scale(1,-1)">E2</text>
+			<text x="85.242919921875" y="451" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,902) scale(1,-1)">ES[7]</text>
+			<rect x="1058.0" y="440.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="1087.58984375" y="469" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,938) scale(1,-1)">E3</text>
+			<text x="1085.242919921875" y="451" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,902) scale(1,-1)">ES[8]</text>
+			<rect x="308.0" y="40.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="337.58984375" y="69" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,138) scale(1,-1)">E4</text>
+			<text x="335.242919921875" y="51" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,102) scale(1,-1)">ES[9]</text>
+			<rect x="1028.0" y="140.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="1057.58984375" y="169" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,338) scale(1,-1)">E5</text>
+			<text x="1051.74365234375" y="151" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,302) scale(1,-1)">ES[10]</text>
+			<rect x="88.0" y="140.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="117.58984375" y="169" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,338) scale(1,-1)">E6</text>
+			<text x="111.74365234375" y="151" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,302) scale(1,-1)">ES[11]</text>
+			<rect x="808.0" y="40.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="837.58984375" y="69" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,138) scale(1,-1)">E7</text>
+			<text x="831.74365234375" y="51" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,102) scale(1,-1)">ES[12]</text>
+			<rect x="408.0" y="560.0" width="84.0" height="50.0" rx="9" ry="9" style="stroke: rgb(77%,83%,87%); stroke-linecap: butt; stroke-width: 1.5; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="437.58984375" y="589" style="font-family: 'DejaVu Sans', sans-serif; font-weight: bold; font-size: 18px;fill: rgb(9%,19%,27%); stroke:none;" transform="translate(0,1178) scale(1,-1)">E8</text>
+			<text x="431.74365234375" y="571" style="font-family: 'DejaVu Sans', sans-serif; font-size: 11px;fill: rgb(32%,40%,47%); stroke:none;" transform="translate(0,1142) scale(1,-1)">ES[13]</text>
+		</g>
+	</g>
+</svg>
