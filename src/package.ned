@@ -1,3 +1,0 @@
-package afdxsimulations;
-
-@license(LGPL);

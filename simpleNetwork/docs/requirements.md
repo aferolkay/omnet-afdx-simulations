@@ -221,6 +221,6 @@ cd simulations
 ```
 
 (`basicTwoEndSystem`'s own `simulations/run` script only passes `-n .:../src`, which is missing the `afdx`/
-`queueinglib` NED paths needed to resolve `afdx.EndSystem` etc. from the command line — it works from the
+`queueinglib` NED paths needed to resolve `afdx.end_system.EndSystem` etc. from the command line — it works from the
 OMNeT++ IDE because the IDE resolves project references itself. The `-n` list above is what actually worked
 in a from-scratch shell run.)
