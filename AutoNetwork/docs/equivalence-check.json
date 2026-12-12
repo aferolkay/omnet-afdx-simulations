@@ -1,0 +1,70 @@
+{
+  "normalization": {
+    "run": "run ID",
+    "run_attributes": [
+      "datetime",
+      "datetimef",
+      "processid",
+      "resultdir"
+    ],
+    "config": [
+      "result-dir"
+    ],
+    "network_type": [
+      "afdx.simulations.networks.AutoNetwork.AutoNetwork",
+      "afdx.topology.AutoNetwork"
+    ],
+    "parameters": [
+      "AutoNetwork typename (qualified network type only)"
+    ],
+    "policy": "All other lines must match byte for byte, in order; no numeric tolerance."
+  },
+  "files": {
+    ".vec": {
+      "identical": true,
+      "normalized_sha256": "adb23bc1510633c3987bdc07619af11209a25a8ba4e400d30a459e7e4a8154d7",
+      "records": {
+        "version": 1,
+        "run": 1,
+        "attr": 4769,
+        "config": 625,
+        "vector": 746,
+        "sample": 2683221
+      },
+      "legacy": "/tmp/afdx-autonetwork-equivalence/legacy/General-#0.vec",
+      "copy": "/tmp/afdx-autonetwork-equivalence/copy/General-#0.vec"
+    },
+    ".sca": {
+      "identical": true,
+      "normalized_sha256": "a5b17743f0d58757ad3fa3b748ba8a698e25d6d3eaedd9c2bbba9382edf36aa4",
+      "records": {
+        "version": 1,
+        "run": 1,
+        "attr": 10675,
+        "config": 625,
+        "par": 5206,
+        "scalar": 1195,
+        "statistic": 446,
+        "field": 3122
+      },
+      "legacy": "/tmp/afdx-autonetwork-equivalence/legacy/General-#0.sca",
+      "copy": "/tmp/afdx-autonetwork-equivalence/copy/General-#0.sca"
+    }
+  },
+  "recorded_settings": {
+    "configname": "General",
+    "seedset": "0",
+    "seed-set": "0",
+    "sim-time-limit": "10.1s"
+  },
+  "inputs_sha256": {
+    "src/topology/AutoNetwork.ned": "753a2858391992044c09900ebbcfc433bf829c8788aa1949ebb72af8c68ae1e9",
+    "simulations/AutoNetwork.ini": "01af005a45c0111032c6be3f3c2f9da37c517f6ea1fc191be3a59a25e62dcad8",
+    "simulations/SW0.txt": "9b15107c8cb2ea521f230fdb714f425c0d2b6382f27869a0784ad11e90373a84",
+    "simulations/SW1.txt": "d64f81da2ba528bb87bc58d96da8780b2fa0b9ed7a2917637ddef07c6fdc9832",
+    "simulations/networks/AutoNetwork/AutoNetwork.ned": "feaa3726ab52695a4336b85ce6d7e9e97c4561dfb8a407d1ac93d31326837f27",
+    "simulations/networks/AutoNetwork/AutoNetwork.ini": "923b76303cc0bd7c3529fe994a9cabcbf94cc02d37e81511f522c95af6702ed5",
+    "simulations/networks/AutoNetwork/SW0.txt": "9b15107c8cb2ea521f230fdb714f425c0d2b6382f27869a0784ad11e90373a84",
+    "simulations/networks/AutoNetwork/SW1.txt": "d64f81da2ba528bb87bc58d96da8780b2fa0b9ed7a2917637ddef07c6fdc9832"
+  }
+}
