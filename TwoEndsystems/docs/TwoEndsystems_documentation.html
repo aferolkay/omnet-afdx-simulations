@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TwoEndsystems — Network documentation</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f1f5f9; color: #17283b; font: 15px/1.5 system-ui, sans-serif; }
+main { max-width: 1440px; margin: auto; padding: 32px; }
+header, section { background: white; border: 1px solid #d8e1eb; border-radius: 12px; padding: 24px; margin-bottom: 24px; }
+h1 { font-size: 32px; margin: 4px 0 12px; overflow-wrap: anywhere; }
+h2 { font-size: 23px; margin: 0 0 10px; } h3 { margin-top: 28px; }
+p { margin: 8px 0 16px; } .muted { color: #52647a; } .eyebrow { color: #126c87; letter-spacing: .1em; font-size: 12px; font-weight: 700; }
+nav, .tools { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+nav a, button { color: #125b86; background: #f0f7fc; border: 1px solid #c4d6e5; padding: 7px 12px; border-radius: 6px; text-decoration: none; font: inherit; cursor: pointer; }
+.tools { margin-bottom: 12px; } .diagram { overflow: auto; border: 1px solid #e2e8f0; border-radius: 8px; background: #fbfdff; }
+svg { display: block; width: 100%; height: auto; max-height: 680px; min-height: 240px; }
+svg text { font-family: system-ui, sans-serif; fill: #17283b; font-size: 16px; font-weight: 600; }
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+caption { text-align: left; color: #52647a; padding-bottom: 10px; }
+th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #dce4ee; vertical-align: top; overflow-wrap: anywhere; }
+th { background: #eaf1f7; font-size: 12px; text-transform: uppercase; letter-spacing: .025em; }
+tbody tr:nth-child(even) { background: #f7f9fc; }
+.numeric { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.vls { min-width: 860px; } .vls td:nth-child(4) { min-width: 150px; }
+.small { font-size: 12px; } .warning { padding: 12px; border-left: 4px solid #c18719; background: #fff8e6; }
+code { font-size: 13px; } .route { display: block; margin-bottom: 5px; }
+@media (max-width: 700px) { main { padding: 10px; } header, section { padding: 16px; } }
+@page { size: A4 landscape; margin: 12mm; }
+@media print {
+  body { background: white; font-size: 10pt; } main { padding: 0; max-width: none; }
+  header, section { border: 0; padding: 0; border-radius: 0; margin-bottom: 18px; }
+  nav, .tools { display: none; } h1 { font-size: 24pt; } h2 { font-size: 17pt; }
+  #virtual-links, #appendix { break-before: page; }
+  .diagram { overflow: visible; break-inside: avoid; } svg { width: 100% !important; height: auto !important; min-height: 0; max-height: 145mm !important; }
+  .table-wrap { overflow: visible; } .vls { min-width: 0; } table { font-size: 9pt; table-layout: fixed; }
+  th, td { padding: 6px; } .numeric { white-space: normal; } thead { display: table-header-group; }
+  tr { break-inside: avoid; } h2, h3 { break-after: avoid; } a { color: inherit; }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="eyebrow">AFDX NETWORK DOCUMENTATION</div>
+  <h1>TwoEndsystems</h1>
+  <p class="muted">2 end systems · 1 logical switches · 2 physical links per plane · 2 virtual links</p>
+  <p class="small muted">Project updated: 2026-12-13T08:07:22.053325+00:00. This document describes the configuration; it is not a simulation validation report.</p>
+  <nav aria-label="Document sections"><a href="#topology">Topology</a><a href="#virtual-links">Virtual links</a><a href="#appendix">Technical appendix</a><button id="print">Print / Save as PDF</button></nav>
+</header>
+<section id="topology">
+  <h2>1. Network topology</h2>
+  <p class="muted">Logical topology, mirrored onto redundant planes A and B. Blue rounded boxes are end systems; green boxes are switches. Lines are full-duplex physical links.</p>
+  <div class="tools"><button id="zoom-in" aria-label="Zoom into topology">Zoom +</button><button id="zoom-out" aria-label="Zoom out of topology">Zoom −</button><button id="fit">Fit topology</button><span class="small muted">Scroll the diagram after zooming. Cable properties are listed in the appendix.</span></div>
+  <div class="diagram">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 433.08381436992926 110.7025044558676" role="img" aria-labelledby="topology-title topology-description">
+    <title id="topology-title">TwoEndsystems topology</title>
+    <desc id="topology-description">3 devices connected by 2 full-duplex links. Device identities and connections are also listed in the technical appendix.</desc>
+    <line x1="66.0" y1="52.0" x2="217.89061565260369" y2="57.63594136486199" stroke="#71879e" stroke-width="2.5"><title>e1: E0 ↔ S1</title></line>
+    <line x1="217.89061565260369" y1="57.63594136486199" x2="367.08381436992926" y2="58.7025044558676" stroke="#71879e" stroke-width="2.5"><title>e2: S1 ↔ E1</title></line>
+    <g><title>E0 (es1) — end system</title>
+      <rect x="30.0" y="30.0" width="72" height="44" rx="18" fill="#e6f2ff" stroke="#2879af" stroke-width="2"/>
+      <text x="66.0" y="58.0" text-anchor="middle">E0</text>
+    </g>
+    <g><title>S1 (sw1) — switch</title>
+      <rect x="181.89061565260369" y="35.63594136486199" width="72" height="44" rx="3" fill="#e1f5ec" stroke="#248061" stroke-width="2"/>
+      <text x="217.89061565260369" y="63.63594136486199" text-anchor="middle">S1</text>
+    </g>
+    <g><title>E1 (es2) — end system</title>
+      <rect x="331.08381436992926" y="36.7025044558676" width="72" height="44" rx="18" fill="#e6f2ff" stroke="#2879af" stroke-width="2"/>
+      <text x="367.08381436992926" y="64.7025044558676" text-anchor="middle">E1</text>
+    </g>
+  </svg>
+  </div>
+</section>
+<section id="virtual-links">
+  <h2>2. Virtual links</h2>
+  <p class="muted">Payload is application data in bytes. BAG, source period / arrival gap, and offset are in milliseconds. A payload range is sampled uniformly for each frame. All destinations of a multicast VL are shown. ρ and σ are the effective policing values; * indicates a manual override.</p>
+  <div class="table-wrap"><table class="vls">
+    <caption>2 virtual links, in editor order</caption>
+    <thead><tr><th scope="col">VL ID</th><th scope="col">Label</th><th scope="col">Source</th><th scope="col">Destinations</th><th scope="col">Payload (B)</th><th scope="col">BAG (ms)</th><th scope="col">Source timing (ms)</th><th scope="col">Offset (ms)</th><th scope="col">ρ (Mbps)</th><th scope="col">σ (bits)</th></tr></thead>
+    <tbody>
+    <tr><td class="numeric"><strong>0x1</strong></td><td>V1</td><td>E0</td><td><div>E1</div></td>
+      <td class="numeric">1024–2048</td><td class="numeric">2</td>
+      <td>Periodic 2</td>
+      <td>0</td>
+      <td class="numeric">8.46</td>
+      <td class="numeric">33840</td></tr>
+    <tr><td class="numeric"><strong>0x2</strong></td><td>V2</td><td>E0</td><td><div>E1</div></td>
+      <td class="numeric">1024–2048</td><td class="numeric">2</td>
+      <td>Periodic 2</td>
+      <td>0</td>
+      <td class="numeric">8.46</td>
+      <td class="numeric">33840</td></tr>
+    </tbody>
+  </table></div>
+</section>
+<section id="appendix">
+  <h2>3. Technical appendix</h2>
+  <h3>Resolved routes and policing</h3>
+  <p class="muted">Routes use device labels. “Auto” indicates values computed by the generator. Routes apply to both redundant planes.</p>
+  <div class="table-wrap"><table><thead><tr><th>VL</th><th>Route(s)</th><th>ρ (Mbps)</th><th>σ (bits)</th><th>Lmax (bits)</th><th>Partition</th></tr></thead><tbody>
+    <tr><td>0x1 · V1</td><td><span class="route">E0 → S1 → E1</span><small>Shortest path</small></td>
+      <td>8.46<br><small>Auto</small></td><td>33840<br><small>Auto</small></td><td>16920</td><td>1</td></tr>
+    <tr><td>0x2 · V2</td><td><span class="route">E0 → S1 → E1</span><small>Shortest path</small></td>
+      <td>8.46<br><small>Auto</small></td><td>33840<br><small>Auto</small></td><td>16920</td><td>2</td></tr>
+  </tbody></table></div>
+  <h3>Devices</h3>
+  <table><thead><tr><th>Label</th><th>Internal ID</th><th>Role</th><th>Clock configuration</th></tr></thead><tbody><tr><td>E0</td><td>es1</td><td>end system</td><td>Device override</td></tr><tr><td>S1</td><td>sw1</td><td>switch</td><td>Device override</td></tr><tr><td>E1</td><td>es2</td><td>end system</td><td>Role default</td></tr></tbody></table>
+  <h3>Physical links</h3>
+  <table><thead><tr><th>Link ID</th><th>Endpoint A</th><th>Endpoint B</th><th>Length (m)</th><th>Rate (Mbps)</th></tr></thead><tbody><tr><td>e1</td><td>E0 (es1)</td><td>S1 (sw1)</td><td>10.0</td><td>100 (default)</td></tr><tr><td>e2</td><td>S1 (sw1)</td><td>E1 (es2)</td><td>10.0</td><td>100 (default)</td></tr></tbody></table>
+  <h3>Simulation parameters and technological delays</h3>
+  <table><thead><tr><th>Parameter (saved field name)</th><th>Value</th></tr></thead><tbody><tr><td>sigma margin factor<br><code class="muted small">sigma_margin_factor</code></td><td>2</td></tr><tr><td>frame header length bytes<br><code class="muted small">frame_header_length_bytes</code></td><td>47</td></tr><tr><td>phy overhead bits<br><code class="muted small">phy_overhead_bits</code></td><td>160</td></tr><tr><td>switch fabric delay s<br><code class="muted small">switch_fabric_delay_s</code></td><td>16us</td></tr><tr><td>latency tech tx delay s<br><code class="muted small">latency_tech_tx_delay_s</code></td><td>0s</td></tr><tr><td>latency tech rx delay s<br><code class="muted small">latency_tech_rx_delay_s</code></td><td>0s</td></tr><tr><td>regulator max vlid queue size<br><code class="muted small">regulator_max_vlid_queue_size</code></td><td>1000</td></tr><tr><td>scheduler service time s<br><code class="muted small">scheduler_service_time_s</code></td><td>0s</td></tr><tr><td>skew max s<br><code class="muted small">skew_max_s</code></td><td>10ms</td></tr><tr><td>skew max test enabled<br><code class="muted small">skew_max_test_enabled</code></td><td>No</td></tr><tr><td>redundancy copy to link a<br><code class="muted small">redundancy_copy_to_link_a</code></td><td>Yes</td></tr><tr><td>redundancy copy to link b<br><code class="muted small">redundancy_copy_to_link_b</code></td><td>Yes</td></tr><tr><td>channel datarate bps<br><code class="muted small">channel_datarate_bps</code></td><td>100 Mbps</td></tr><tr><td>channel length m<br><code class="muted small">channel_length_m</code></td><td>10</td></tr><tr><td>network id<br><code class="muted small">network_id</code></td><td>153</td></tr><tr><td>interface id<br><code class="muted small">interface_id</code></td><td>0</td></tr><tr><td>udp src port<br><code class="muted small">udp_src_port</code></td><td>4660</td></tr><tr><td>udp dest port<br><code class="muted small">udp_dest_port</code></td><td>22136</td></tr><tr><td>seq num default<br><code class="muted small">seq_num_default</code></td><td>0</td></tr><tr><td>route table path prefix<br><code class="muted small">route_table_path_prefix</code></td><td>Default</td></tr><tr><td>output directory<br><code class="muted small">output_directory</code></td><td>Default</td></tr><tr><td>validation sim time limit s<br><code class="muted small">validation_sim_time_limit_s</code></td><td>1s</td></tr></tbody></table>
+  <h3>Free-running clocks and oscillators</h3>
+  <p class="muted">Device overrides replace their role default. A logical switch override applies to both A and B clocks; random samples remain independent. Zero recording interval disables periodic samples.</p>
+<h4>End-system default</h4><table><thead><tr><th>Clock parameter</th><th>Value</th></tr></thead><tbody><tr><td>oscillator</td><td>constant</td></tr><tr><td>drift ppm</td><td>0 ppm</td></tr><tr><td>initial time s</td><td>0s</td></tr><tr><td>tick length s</td><td>10ns</td></tr><tr><td>recording interval s</td><td>50ms</td></tr><tr><td>change interval s</td><td>1ms</td></tr><tr><td>drift change ppm</td><td>10 ppm</td></tr><tr><td>lower limit ppm</td><td>-200 ppm</td></tr><tr><td>upper limit ppm</td><td>200 ppm</td></tr></tbody></table><h4>Switch default (A and B)</h4><table><thead><tr><th>Clock parameter</th><th>Value</th></tr></thead><tbody><tr><td>oscillator</td><td>constant</td></tr><tr><td>drift ppm</td><td>0 ppm</td></tr><tr><td>initial time s</td><td>0s</td></tr><tr><td>tick length s</td><td>10ns</td></tr><tr><td>recording interval s</td><td>50ms</td></tr><tr><td>change interval s</td><td>1ms</td></tr><tr><td>drift change ppm</td><td>10 ppm</td></tr><tr><td>lower limit ppm</td><td>-200 ppm</td></tr><tr><td>upper limit ppm</td><td>200 ppm</td></tr></tbody></table><h4>E0 (es1) override</h4><table><thead><tr><th>Clock parameter</th><th>Value</th></tr></thead><tbody><tr><td>oscillator</td><td>constant</td></tr><tr><td>drift ppm</td><td>0 ppm</td></tr><tr><td>initial time s</td><td>0s</td></tr><tr><td>tick length s</td><td>10ns</td></tr><tr><td>recording interval s</td><td>50ms</td></tr><tr><td>change interval s</td><td>1ms</td></tr><tr><td>drift change ppm</td><td>10 ppm</td></tr><tr><td>lower limit ppm</td><td>-200 ppm</td></tr><tr><td>upper limit ppm</td><td>200 ppm</td></tr></tbody></table><h4>S1 (sw1) override</h4><table><thead><tr><th>Clock parameter</th><th>Value</th></tr></thead><tbody><tr><td>oscillator</td><td>constant</td></tr><tr><td>drift ppm</td><td>0 ppm</td></tr><tr><td>initial time s</td><td>0s</td></tr><tr><td>tick length s</td><td>10ns</td></tr><tr><td>recording interval s</td><td>50ms</td></tr><tr><td>change interval s</td><td>1ms</td></tr><tr><td>drift change ppm</td><td>10 ppm</td></tr><tr><td>lower limit ppm</td><td>-200 ppm</td></tr><tr><td>upper limit ppm</td><td>200 ppm</td></tr></tbody></table></section>
+</main>
+<script>
+(() => {
+  const svg = document.querySelector('svg');
+  let width = null;
+  function zoom(factor) {
+    width = Math.max(240, Math.min(20000, (width || svg.getBoundingClientRect().width) * factor));
+    svg.style.width = width + 'px';
+    svg.style.height = width * svg.viewBox.baseVal.height / svg.viewBox.baseVal.width + 'px';
+    svg.style.maxHeight = 'none';
+  }
+  document.getElementById('zoom-in').onclick = () => zoom(1.4);
+  document.getElementById('zoom-out').onclick = () => zoom(1 / 1.4);
+  document.getElementById('fit').onclick = () => { width = null; svg.removeAttribute('style'); };
+  document.getElementById('print').onclick = () => window.print();
+})();
+</script>
+</body>
+</html>

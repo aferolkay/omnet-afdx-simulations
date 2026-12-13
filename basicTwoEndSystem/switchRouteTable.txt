@@ -1,3 +1,0 @@
-*** VL ID - Ports Mapping for switch ***
-0x1000 : {1}
-0x2000 : {0}
