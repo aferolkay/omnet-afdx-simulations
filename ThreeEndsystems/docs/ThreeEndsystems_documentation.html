@@ -47,7 +47,7 @@ code { font-size: 13px; } .route { display: block; margin-bottom: 5px; }
   <div class="eyebrow">AFDX NETWORK DOCUMENTATION</div>
   <h1>ThreeEndsystems</h1>
   <p class="muted">3 end systems · 1 logical switches · 3 physical links per plane · 5 virtual links</p>
-  <p class="small muted">Project updated: 2026-12-13T17:31:20.979420+00:00. This document describes the configuration; it is not a simulation validation report.</p>
+  <p class="small muted">Project updated: 2026-12-14T21:07:32.074827+00:00. This document describes the configuration; it is not a simulation validation report.</p>
   <nav aria-label="Document sections"><a href="#topology">Topology</a><a href="#virtual-links">Virtual links</a><a href="#appendix">Technical appendix</a><button id="print">Print / Save as PDF</button></nav>
 </header>
 <section id="topology">
@@ -88,11 +88,11 @@ code { font-size: 13px; } .route { display: block; margin-bottom: 5px; }
     <thead><tr><th scope="col">VL ID</th><th scope="col">Label</th><th scope="col">Source</th><th scope="col">Destinations</th><th scope="col">Payload (B)</th><th scope="col">BAG (ms)</th><th scope="col">Source timing (ms)</th><th scope="col">Offset (ms)</th><th scope="col">ρ (Mbps)</th><th scope="col">σ (bits)</th></tr></thead>
     <tbody>
     <tr><td class="numeric"><strong>0x1</strong></td><td>V1</td><td>E0</td><td><div>E2</div></td>
-      <td class="numeric">2048</td><td class="numeric">3</td>
-      <td>Periodic 3</td>
+      <td class="numeric">1471</td><td class="numeric">2</td>
+      <td>Periodic 2</td>
       <td>0.5</td>
-      <td class="numeric">5.64</td>
-      <td class="numeric">33840</td></tr>
+      <td class="numeric">6.152</td>
+      <td class="numeric">24608</td></tr>
     <tr><td class="numeric"><strong>0x2</strong></td><td>V2</td><td>E0</td><td><div>E2</div></td>
       <td class="numeric">512</td><td class="numeric">1</td>
       <td>Periodic 1</td>
@@ -100,21 +100,21 @@ code { font-size: 13px; } .route { display: block; margin-bottom: 5px; }
       <td class="numeric">4.632</td>
       <td class="numeric">9264</td></tr>
     <tr><td class="numeric"><strong>0x3</strong></td><td>V3</td><td>E1</td><td><div>E2</div></td>
-      <td class="numeric">2048</td><td class="numeric">5</td>
-      <td>Periodic 5</td>
-      <td>1.5</td>
-      <td class="numeric">3.384</td>
-      <td class="numeric">33840</td></tr>
+      <td class="numeric">1471</td><td class="numeric">4</td>
+      <td>Periodic 4</td>
+      <td>1.7</td>
+      <td class="numeric">3.076</td>
+      <td class="numeric">24608</td></tr>
     <tr><td class="numeric"><strong>0x4</strong></td><td>V4</td><td>E1</td><td><div>E2</div></td>
-      <td class="numeric">2048</td><td class="numeric">3</td>
-      <td>Periodic 3</td>
-      <td>0.5</td>
-      <td class="numeric">5.64</td>
-      <td class="numeric">33840</td></tr>
+      <td class="numeric">1471</td><td class="numeric">2</td>
+      <td>Periodic 2</td>
+      <td>0.7</td>
+      <td class="numeric">6.152</td>
+      <td class="numeric">24608</td></tr>
     <tr><td class="numeric"><strong>0x5</strong></td><td>V5</td><td>E1</td><td><div>E2</div></td>
       <td class="numeric">256</td><td class="numeric">1</td>
       <td>Periodic 1</td>
-      <td>0</td>
+      <td>0.2</td>
       <td class="numeric">2.584</td>
       <td class="numeric">5168</td></tr>
     </tbody>
@@ -126,13 +126,13 @@ code { font-size: 13px; } .route { display: block; margin-bottom: 5px; }
   <p class="muted">Routes use device labels. “Auto” indicates values computed by the generator. Routes apply to both redundant planes.</p>
   <div class="table-wrap"><table><thead><tr><th>VL</th><th>Route(s)</th><th>ρ (Mbps)</th><th>σ (bits)</th><th>Lmax (bits)</th><th>Partition</th></tr></thead><tbody>
     <tr><td>0x1 · V1</td><td><span class="route">E0 → S1 → E2</span><small>Shortest path</small></td>
-      <td>5.64<br><small>Auto</small></td><td>33840<br><small>Auto</small></td><td>16920</td><td>1</td></tr>
+      <td>6.152<br><small>Auto</small></td><td>24608<br><small>Auto</small></td><td>12304</td><td>1</td></tr>
     <tr><td>0x2 · V2</td><td><span class="route">E0 → S1 → E2</span><small>Shortest path</small></td>
       <td>4.632<br><small>Auto</small></td><td>9264<br><small>Auto</small></td><td>4632</td><td>2</td></tr>
     <tr><td>0x3 · V3</td><td><span class="route">E1 → S1 → E2</span><small>Shortest path</small></td>
-      <td>3.384<br><small>Auto</small></td><td>33840<br><small>Auto</small></td><td>16920</td><td>3</td></tr>
+      <td>3.076<br><small>Auto</small></td><td>24608<br><small>Auto</small></td><td>12304</td><td>3</td></tr>
     <tr><td>0x4 · V4</td><td><span class="route">E1 → S1 → E2</span><small>Shortest path</small></td>
-      <td>5.64<br><small>Auto</small></td><td>33840<br><small>Auto</small></td><td>16920</td><td>4</td></tr>
+      <td>6.152<br><small>Auto</small></td><td>24608<br><small>Auto</small></td><td>12304</td><td>4</td></tr>
     <tr><td>0x5 · V5</td><td><span class="route">E1 → S1 → E2</span><small>Shortest path</small></td>
       <td>2.584<br><small>Auto</small></td><td>5168<br><small>Auto</small></td><td>2584</td><td>5</td></tr>
   </tbody></table></div>
