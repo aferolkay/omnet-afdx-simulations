@@ -8,9 +8,7 @@
 *** Entries (a link that only passes through still needs an entry here; the router aborts
 *** the run on an id it cannot find). Several ports on one line means multicast.
 ***   0x1 = V1 -> port(s) 1
-***   0x2 = V2 -> port(s) 1
 ***
 *** NOTE: no comments below this point. The table parser mis-handles a comma appearing
 *** after a port list, so annotations stay in this header block.
 0x1 : {1}
-0x2 : {1}

@@ -20,7 +20,7 @@ network TwoEndsystems
 {
     submodules:
         // End systems:
-        //   [0] E0 - 2 outgoing virtual link(s)
+        //   [0] E0 - 1 outgoing virtual link(s)
         //   [1] E1 - 0 outgoing virtual link(s)
         ES[2]: afdx.end_system.EndSystem;
 
